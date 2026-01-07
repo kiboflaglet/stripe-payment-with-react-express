@@ -1,0 +1,51 @@
+.checkout-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.card {
+  border: 1px solid white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card-header {
+  font-size: 16px;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-option-item-header {
+  display: flex;
+  align-items: items-center;
+  gap: 7px;
+}
+
+.payment-option-item {
+    cursor: pointer;
+}
+
+.payment-credit-card-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.payment-credit-card-form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}

@@ -1,0 +1,28 @@
+#root {
+  padding: 2rem;
+}
+
+.container {
+  width: 100%;
+}
+
+.header {
+  font-size: 24px;
+  padding: 8px;
+}
+
+thead {
+  font-size: 12px;
+  opacity: 50%;
+}
+
+tbody {
+  font-size: 14px;
+}
+
+
+table {
+  text-align: left;
+  width: 100%;
+  padding: 8px;
+}
