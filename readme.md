@@ -1,0 +1,1 @@
+Payment application based on Stripe
